@@ -176,7 +176,6 @@
     "js": {
       "__XEOKIT__.version": "([\\d\\.]+)\\;version:\\1"
     },
-    "html": "xeokit-sdk(?:\\.min)?\\.js",
     "oss": true,
     "scriptSrc": "xeokit-sdk(?:\\.min)?\\.js",
     "website": "https://xeokit.io"
