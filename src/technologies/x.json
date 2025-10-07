@@ -173,8 +173,12 @@
     ],
     "description": "xeokit is an open-source 3D graphics SDK from xeolabs and Creoox for BIM and AEC. High performance & double precision empower visualization of large, complex 3D models. Used by AECO + FM industry leaders for viewing IFC, BCF, point clouds and more.",
     "icon": "xeokit.svg",
+    "js": {
+      "__XEOKIT__.version": "([\\d\\.]+)\\;version:\\1"
+    },
+    "html": "xeokit-sdk(?:\\.min)?\\.js",
     "oss": true,
-    "scriptSrc": "xeokit-sdk.*\\.js",
+    "scriptSrc": "xeokit-sdk(?:\\.min)?\\.js",
     "website": "https://xeokit.io"
   },
   "Xeora": {
