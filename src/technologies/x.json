@@ -167,19 +167,6 @@
     },
     "website": "http://xenforo.com"
   },
-  "xeokit": {
-    "cats": [
-      25
-    ],
-    "description": "xeokit is an open-source 3D graphics SDK from xeolabs and Creoox for BIM and AEC. High performance & double precision empower visualization of large, complex 3D models. Used by AECO + FM industry leaders for viewing IFC, BCF, point clouds and more.",
-    "icon": "xeokit.svg",
-    "js": {
-      "__XEOKIT__.version": "([\\d\\.]+)\\;version:\\1"
-    },
-    "oss": true,
-    "scriptSrc": "xeokit-sdk(?:\\.min)?\\.js",
-    "website": "https://xeokit.io"
-  },
   "Xeora": {
     "cats": [
       18
@@ -321,6 +308,19 @@
     },
     "scriptSrc": "xcharts\\.js",
     "website": "https://tenxer.github.io/xcharts/"
+  },
+  "xeokit-sdk": {
+    "cats": [
+      25
+    ],
+    "description": "xeokit is an open-source 3D graphics SDK from xeolabs and Creoox for BIM and AEC. High performance & double precision empower visualization of large, complex 3D models. Used by AECO + FM industry leaders for viewing IFC, BCF, point clouds and more.",
+    "icon": "xeokit.svg",
+    "js": {
+      "__XEOKIT__.version": "(.*)\\;version:\\1"
+    },
+    "oss": true,
+    "scriptSrc": "xeokit-sdk(?:\\.min)?\\.js",
+    "website": "https://xeokit.io"
   },
   "xtCommerce": {
     "cats": [
