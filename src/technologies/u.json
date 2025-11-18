@@ -971,5 +971,14 @@
     "oss": true,
     "website": "https://utteranc.es/",
     "xhr": "\\.utteranc\\.es"
+  },
+  "UtilaCSS": {
+    "cats": ["CSS frameworks"],
+    "website": "https://utila.vercel.app",
+    "description": "A lightweight, minimal CSS framework.",
+    "html": [
+      "utila(\\.min)?\\.css"
+    ],
+    "implies": ["CSS"]
   }
 }
