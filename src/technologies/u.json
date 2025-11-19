@@ -971,5 +971,29 @@
     "oss": true,
     "website": "https://utteranc.es/",
     "xhr": "\\.utteranc\\.es"
+  },
+  "Utila": {
+    "cats": [
+      18
+    ],
+    "description": "A utility-first CSS framework similar to Bootstrap.",
+    "icon": "Utila.svg",
+    "website": "https://utila.vercel.app/",
+    "headers": {},
+    "dom": {
+      "classes": [
+        "container",
+        "flex",
+        "btn",
+        "card"
+      ]
+    },
+    "scripts": {},
+    "css": {
+      "patterns": [
+        "utila.css",
+        "utila.min.css"
+      ]
+    }
   }
 }
